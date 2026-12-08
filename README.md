@@ -20,7 +20,7 @@ npm install
 npm run dev        # http://localhost:3000
 ```
 
-Set these in `.env.local`:
+Copy `.env.example` to `.env.local` and set:
 
 | Variable | Purpose |
 |----------|---------|
