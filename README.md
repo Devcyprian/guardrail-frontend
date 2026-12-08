@@ -13,7 +13,7 @@
 
 ---
 
-Giving an AI agent a wallet should not mean losing sight of it. The Guardrail Dashboard shows what your agent is allowed to spend, what it has spent today, and lets a human stop it with one click. It talks directly to the [Guardrail vault contract](https://github.com/Devcyprian/guardrail-contract) through your Freighter wallet; there is no backend and no custody.
+Giving an AI agent a wallet should not mean losing sight of it. The Guardrail Dashboard shows what your agent is allowed to spend, what it has spent today, and lets a human stop it with one click. It talks directly to the [Guardrail vault contract](https://github.com/Guardrail-protocol/guardrail-contract) through your Freighter wallet; there is no backend and no custody.
 
 ## Features
 
@@ -38,7 +38,7 @@ flowchart LR
 ## Quick start
 
 ```bash
-git clone https://github.com/Devcyprian/guardrail-frontend
+git clone https://github.com/Guardrail-protocol/guardrail-frontend
 cd guardrail-frontend
 npm install
 npm run dev        # http://localhost:3000
@@ -51,7 +51,7 @@ NEXT_PUBLIC_GUARDRAIL_CONTRACT_ID=C...   # your deployed vault
 NEXT_PUBLIC_USDC_CONTRACT_ID=C...        # token the vault holds
 ```
 
-You need [Freighter](https://www.freighter.app/) set to **Testnet** and a funded account (Friendbot). Deploy a vault first with the [contract repo](https://github.com/Devcyprian/guardrail-contract#deploy-and-use-on-testnet).
+You need [Freighter](https://www.freighter.app/) set to **Testnet** and a funded account (Friendbot). Deploy a vault first with the [contract repo](https://github.com/Guardrail-protocol/guardrail-contract#deploy-and-use-on-testnet).
 
 ## Scripts
 
@@ -82,7 +82,7 @@ lib/          Stellar and contract helpers
 - [ ] Alerts when the agent nears its cap
 - [ ] Mobile layout
 
-See [Issues](https://github.com/Devcyprian/guardrail-frontend/issues); several are tagged `good first issue`.
+See [Issues](https://github.com/Guardrail-protocol/guardrail-frontend/issues); several are tagged `good first issue`.
 
 ## Contributing
 
@@ -92,10 +92,10 @@ Pick an issue, comment that you are on it, open a PR. Run `npm run build` before
 
 | Repo | What |
 |------|------|
-| [guardrail-contract](https://github.com/Devcyprian/guardrail-contract) | Soroban vault |
-| [guardrail-frontend](https://github.com/Devcyprian/guardrail-frontend) | Dashboard (you are here) |
-| [guardrail-docs](https://github.com/Devcyprian/guardrail-docs) | Docs |
-| [bitscan](https://github.com/Devcyprian/bitscan) | Soroban security linter |
+| [guardrail-contract](https://github.com/Guardrail-protocol/guardrail-contract) | Soroban vault |
+| [guardrail-frontend](https://github.com/Guardrail-protocol/guardrail-frontend) | Dashboard (you are here) |
+| [guardrail-docs](https://github.com/Guardrail-protocol/guardrail-docs) | Docs |
+| [bitscan](https://github.com/Bitscan-dev/bitscan) | Soroban security linter |
 
 ## License
 
